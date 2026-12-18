@@ -1,0 +1,20 @@
+BAIXADOR UNIVERSAL — VERSÃO PWA
+
+CONTEÚDO
+- index.html: aplicativo, com a interface e funções originais preservadas.
+- manifest.webmanifest: configuração de instalação.
+- sw.js: cache dos arquivos do aplicativo para abrir a interface offline.
+- icon.svg: ícone do aplicativo.
+
+COMO INSTALAR NO WINDOWS (GRATUITAMENTE)
+1. Publique esta pasta em um endereço HTTPS. Uma opção gratuita é o GitHub Pages.
+2. Abra o endereço publicado no Google Chrome ou Microsoft Edge.
+3. Use o ícone de instalação na barra de endereço ou o menu do navegador > Instalar página como aplicativo.
+4. Depois da instalação, o aplicativo poderá ser aberto pelo Menu Iniciar e fixado na barra de tarefas.
+
+IMPORTANTE
+- PWA precisa ser servido por HTTPS (ou localhost) para permitir instalação e service worker.
+- O aplicativo guarda a interface para abrir offline, mas o encaminhamento ao Cobalt e os downloads exigem internet.
+- Este HTML não baixa os vídeos diretamente: ele encaminha o link ao site externo https://cobalt.tools/.
+- O funcionamento depende do suporte do serviço externo e das regras das plataformas.
+- Use apenas conteúdo que você tenha autorização para salvar. Não forneça senhas.
